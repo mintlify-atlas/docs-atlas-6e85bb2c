@@ -1,0 +1,66 @@
+{
+  "projectType": "api-service",
+  "projectName": "Backend Practica",
+  "projectDescription": "A Node.js REST API with JWT authentication, user management, and PostgreSQL database integration.",
+  "theme": "aspen",
+  "primaryColor": "#10b981",
+  "lightColor": "#34d399",
+  "darkColor": "#059669",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "environment-setup"]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": ["architecture", "authentication", "database"]
+          },
+          {
+            "group": "Guides",
+            "pages": ["guides/user-management", "guides/deployment", "guides/docker-setup"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Authentication",
+            "pages": ["api/auth/login", "api/auth/logout"]
+          },
+          {
+            "group": "Users",
+            "pages": ["api/users/create", "api/users/get-all"]
+          },
+          {
+            "group": "Middleware",
+            "pages": ["api/middleware/auth", "api/middleware/validation", "api/middleware/admin"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "JWT-based authentication with secure HTTP-only cookies",
+    "Role-based access control (admin and regular users)",
+    "Password hashing with bcrypt",
+    "Request validation with Zod schemas",
+    "PostgreSQL database integration",
+    "Structured logging with Pino",
+    "Docker-ready with PostgreSQL container setup"
+  ],
+  "publicApiSurface": [
+    "POST /login - User login with email and password",
+    "POST /logout - User logout and cookie cleanup",
+    "POST /api/usuarios - Create new user (admin only)",
+    "GET /api/usuarios - Get all users (authenticated)",
+    "authMiddleware - JWT token verification middleware",
+    "isAdmin - Admin role verification middleware",
+    "validate - Zod schema validation middleware",
+    "createUserSchema - User creation validation schema"
+  ]
+}
